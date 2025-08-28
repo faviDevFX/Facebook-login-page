@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CREATE ACCOUNT</title>
+    <link rel="stylesheet" href="Account.css" />
+  </head>
+  <body>
+    <div class="create-account">
+      <h2>Create Account</h2>
+      <form action="">
+        <div id="create-account-form">
+          <input type="text" placeholder="First Name" required /><br />
+          <input type="text" placeholder="Last Name" required /><br />
+          <input type="number" placeholder="phone number" required /><br />
+          <input type="email" placeholder="Email" required /><br />
+          <input
+            id="input-password"
+            type="password"
+            placeholder="Password"
+            required
+          /><br />
+          <input
+            id="input-confirm-password"
+            type="password"
+            placeholder="Confirm Password"
+            required
+          /><br />
+        </div>
+        <label for="gender">Gender:</label><br />
+        <select id="gender" name="gender">
+          <option value="">Select</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+          <option value="other">Other</option>
+          <option value="animal">Animal</option>
+          <option value="prefer">Prefer not to say</option></select
+        ><br />
+        <button id="button-type" type="submit">Create Account</button>
+      </form>
+      <p>Already have an account? <a href="index.html">Log In</a></p>
+    </div>
+
+    <script src="account.js"></script>
+  </body>
+</html>

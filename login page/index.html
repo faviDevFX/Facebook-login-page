@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="login-form">
+      <div class="login-box">
+        <i class="fa-brands fa-facebook"></i>
+        <h4>Welcome to Facebook</h4>
+        <p>Please login to continue using facebook</p>
+      </div>
+      <form action="">
+        <div class="input-box">
+          <label class="email" for="email">Email</label><br />
+          <i class="fa-regular fa-circle-user"></i>
+
+          <input
+            id="input-email"
+            class="field"
+            type="text"
+            placeholder="Email or Phone Number"
+            required
+          />
+        </div>
+        <div class="input-box">
+          <label class="password" for="password"
+            >Password
+            <span><a href="password.html">Forgot Password?</a></span></label
+          >
+
+          <i class="fa-regular fa-lock"></i
+          ><input
+            id="input-password"
+            class="field"
+            type="password"
+            placeholder="Password"
+            required
+          />
+        </div>
+        <div class="remember-me">
+          <input class="checkbox" type="checkbox" id="remember-me" />
+          <label for="remember-me">Remember Me</label>
+        </div>
+        <div class="button">
+          <button type="submit">Log In</button>
+        </div>
+        <div class="links">
+          <p class="signup-prompt">Don't have an account?</p>
+          <a href="account.html">Sign Up</a>
+        </div>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
